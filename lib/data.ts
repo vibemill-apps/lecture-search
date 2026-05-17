@@ -376,3 +376,4 @@ export const lectureNotes: LectureNote[] = [
 
 export const allTags = Array.from(new Set(lectureNotes.flatMap(n => n.tags))).sort();
 export const allCourses = Array.from(new Set(lectureNotes.map(n => n.course))).sort();
+// good enough
